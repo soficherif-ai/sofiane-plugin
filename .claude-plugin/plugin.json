@@ -1,0 +1,23 @@
+{
+  "name": "sofiane",
+  "version": "1.0.0",
+  "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in.",
+  "author": {
+    "name": "Sofiane",
+    "url": "https://sofiane.ai"
+  },
+  "homepage": "https://sofiane.ai/connect",
+  "license": "MIT",
+  "keywords": [
+    "sofiane",
+    "know-how",
+    "playbooks",
+    "security",
+    "architecture",
+    "go-to-market",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://sofiane.ai/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/soficherif-ai/sofiane-plugin"
+}

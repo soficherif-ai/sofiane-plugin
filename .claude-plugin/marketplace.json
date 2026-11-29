@@ -1,0 +1,15 @@
+{
+  "name": "sofiane",
+  "owner": {
+    "name": "Sofiane",
+    "url": "https://sofiane.ai"
+  },
+  "plugins": [
+    {
+      "name": "sofiane",
+      "source": "./",
+      "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in."
+    }
+  ],
+  "description": "Context for your AI from people who have built, scaled and sold software."
+}

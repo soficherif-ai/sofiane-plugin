@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sofiane": {
+      "type": "http",
+      "url": "https://sofiane.ai/mcp"
+    }
+  }
+}
