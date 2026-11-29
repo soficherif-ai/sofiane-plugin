@@ -13,7 +13,7 @@ Sofiane gives your AI playbooks, tips, trade-offs and a directory of tools acros
 
 Add Sofiane from your AI app's plugin directory, or see [sofiane.ai/connect](https://sofiane.ai/connect).
 
-To add this repository as a marketplace instead:
+It works in Claude and ChatGPT. In Claude Code, you can also add this repository as a marketplace:
 
 ```
 /plugin marketplace add soficherif-ai/sofiane-plugin

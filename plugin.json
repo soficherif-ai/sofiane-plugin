@@ -1,0 +1,107 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sofiane",
+  "version": "1.1.0",
+  "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in.",
+  "author": {
+    "name": "Sofiane",
+    "url": "https://sofiane.ai"
+  },
+  "homepage": "https://sofiane.ai/connect",
+  "repository": "https://github.com/soficherif-ai/sofiane-plugin",
+  "license": "MIT",
+  "keywords": [
+    "sofiane",
+    "know-how",
+    "playbooks",
+    "security",
+    "architecture",
+    "go-to-market",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sofiane",
+        "shortDescription": "Know-how from real builders",
+        "longDescription": "Sofiane gives your AI know-how from people who have built, scaled and sold software: playbooks, tips, trade-offs, concepts and stories, written by people, not by AI. It also covers products and services, standards, and terms. Topics span design, architecture, building, security, performance, reliability, costs, marketing, usability, taste, AI-ready products and go-to-market.\n\nSay \"Sofiane\" in your message and your AI checks Sofiane before it answers. Playbooks go one step at a time. Start with \"Ask Sofiane what I can ask\".\n\nFor founders, builders and small teams making software, technical or not. Sofiane runs only when you name it. It never sees your chats, only the short, general question your AI sends. It doesn't read your code or files and doesn't take actions in other apps.",
+        "developerName": "Sofiane",
+        "category": "Productivity",
+        "capabilities": [
+          "Find playbooks, tips and trade-offs",
+          "Follow a playbook step by step",
+          "Look up products, standards and terms",
+          "Send a support message to Sofi"
+        ],
+        "websiteURL": "https://sofiane.ai",
+        "supportURL": "https://sofiane.ai/connect",
+        "privacyPolicyURL": "https://sofiane.ai/privacy",
+        "termsOfServiceURL": "https://sofiane.ai/terms",
+        "defaultPrompt": [
+          "Ask Sofiane what I can ask",
+          "Ask Sofiane to help me build a web app",
+          "Ask Sofiane if my app is safe to launch"
+        ],
+        "brandColor": "#171717",
+        "brandColorDark": "#EBEBEB",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Open Getting started",
+              "prompt": "Ask Sofiane what I can ask",
+              "tools_triggered": "knowledge",
+              "expected_behavior": "Opens Sofiane's Getting started: a short explanation and four goals to pick from, each with starter prompts. No search is run."
+            },
+            {
+              "description": "Follow a playbook one step at a time",
+              "prompt": "Ask Sofiane to help me build a web app",
+              "tools_triggered": "knowledge",
+              "expected_behavior": "Opens the Launch a new web app playbook and walks through it one step at a time, asking before moving to the next step."
+            },
+            {
+              "description": "Answer a security question with a tip",
+              "prompt": "Ask Sofiane where my API keys should live",
+              "tools_triggered": "knowledge",
+              "expected_behavior": "Returns the entry on keeping paid API keys out of the app, with the concrete steps, and shows the Checked Sofiane line."
+            },
+            {
+              "description": "Look up a product, standard or term",
+              "prompt": "Ask Sofiane what a passkey is",
+              "tools_triggered": "knowledge",
+              "expected_behavior": "Returns the glossary term and the related standard, explained in plain language."
+            },
+            {
+              "description": "Send a support message with consent",
+              "prompt": "Tell Sofiane the onboarding playbook skipped a step",
+              "tools_triggered": "workspace",
+              "expected_behavior": "Shows the exact message it will send and asks for a yes. Sends it to Sofi only after the member agrees."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Message that does not name Sofiane",
+              "prompt": "Write a haiku about autumn."
+            },
+            {
+              "description": "General coding question without Sofiane",
+              "prompt": "Fix the syntax error in this JavaScript loop."
+            },
+            {
+              "description": "Unsupported payment request",
+              "prompt": "Ask Sofiane to pay my hosting bill."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Sofiane is free. It doesn't sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Sofiane connector and the sofiane skill. Sofiane runs only when you name it."
+      }
+    }
+  }
+}
