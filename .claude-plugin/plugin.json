@@ -1,6 +1,6 @@
 {
   "name": "sofiane",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in.",
   "author": {
     "name": "Sofiane",
@@ -19,5 +19,8 @@
   ],
   "privacyPolicyUrl": "https://sofiane.ai/privacy",
   "icon": "./assets/icon.png",
-  "repository": "https://github.com/soficherif-ai/sofiane-plugin"
+  "repository": "https://github.com/soficherif-ai/sofiane-plugin",
+  "documentationUrl": "https://sofiane.ai/ask",
+  "supportUrl": "https://sofiane.ai/support",
+  "termsOfServiceUrl": "https://sofiane.ai/terms"
 }

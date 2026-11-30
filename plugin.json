@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sofiane",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in.",
   "author": {
     "name": "Sofiane",
@@ -34,7 +34,7 @@
           "Send a support message to Sofi"
         ],
         "websiteURL": "https://sofiane.ai",
-        "supportURL": "https://sofiane.ai/connect",
+        "supportURL": "https://sofiane.ai/support",
         "privacyPolicyURL": "https://sofiane.ai/privacy",
         "termsOfServiceURL": "https://sofiane.ai/terms",
         "defaultPrompt": [
