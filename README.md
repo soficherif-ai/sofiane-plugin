@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="Sofiane" width="96" height="96">
+  <img src="https://sofiane.ai/icon-512.png" alt="Sofiane" width="96" height="96">
 </p>
 
 <h1 align="center">Sofiane</h1>

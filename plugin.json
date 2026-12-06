@@ -45,8 +45,8 @@
         ],
         "brandColor": "#171717",
         "brandColorDark": "#EBEBEB",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "composerIcon": "https://sofiane.ai/icon-512.png",
+        "logo": "https://sofiane.ai/icon-512.png"
       },
       "review": {
         "test_cases": {
