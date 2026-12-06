@@ -11,13 +11,14 @@
   "repository": "https://github.com/soficherif-ai/sofiane-plugin",
   "license": "MIT",
   "keywords": [
-    "sofiane",
-    "know-how",
-    "playbooks",
+    "launch-readiness",
+    "quality",
     "security",
-    "architecture",
+    "product-design",
+    "sales",
     "go-to-market",
-    "mcp"
+    "best-practices",
+    "ai-workflows"
   ],
   "extensions": {
     "com.openai": {
