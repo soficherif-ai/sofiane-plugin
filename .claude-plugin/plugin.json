@@ -18,7 +18,7 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://sofiane.ai/privacy",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/soficherif-ai/sofiane-plugin",
   "documentationUrl": "https://sofiane.ai/ask",
   "supportUrl": "https://sofiane.ai/support",
