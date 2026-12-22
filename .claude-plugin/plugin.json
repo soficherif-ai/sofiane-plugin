@@ -1,8 +1,8 @@
 {
   "name": "sofiane",
   "displayName": "Sofiane",
-  "version": "1.1.1",
-  "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in.",
+  "version": "1.2.0",
+  "description": "AI is powerful. It just doesn't know what good looks like. Say \"Sofiane\" and your AI gets playbooks, checklists and lessons from people who've built, scaled and sold software, then uses them to do the work right the first time: security, design, costs, launch, sales and more. Try \"Ask Sofiane to check over my web app before I launch it\", \"Ask Sofiane how to keep my API keys safe\" or \"Use Sofiane to make a kickoff deck\". Free. Runs only when you name it.",
   "author": {
     "name": "Sofiane",
     "url": "https://sofiane.ai"

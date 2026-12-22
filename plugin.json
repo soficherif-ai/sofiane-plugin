@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sofiane",
-  "version": "1.1.1",
-  "description": "Context for your AI from people who have built, scaled and sold software. Adds the Sofiane connector and a skill so saying \"Sofiane\" brings it in.",
+  "version": "1.2.0",
+  "description": "AI is powerful. It just doesn't know what good looks like. Say \"Sofiane\" and your AI gets playbooks, checklists and lessons from people who've built, scaled and sold software, then uses them to do the work right the first time: security, design, costs, launch, sales and more. Try \"Ask Sofiane to check over my web app before I launch it\", \"Ask Sofiane how to keep my API keys safe\" or \"Use Sofiane to make a kickoff deck\". Free. Runs only when you name it.",
   "author": {
     "name": "Sofiane",
     "url": "https://sofiane.ai"
@@ -25,12 +25,12 @@
       "interface": {
         "displayName": "Sofiane",
         "shortDescription": "Know-how from real builders",
-        "longDescription": "Sofiane gives your AI know-how from people who have built, scaled and sold software: playbooks, tips, trade-offs, concepts and stories, written by people, not by AI. It also covers products and services, standards, and terms. Topics span design, architecture, building, security, performance, reliability, costs, marketing, usability, taste, AI-ready products and go-to-market.\n\nSay \"Sofiane\" in your message and your AI checks Sofiane before it answers. Playbooks go one step at a time. Start with \"Ask Sofiane what I can ask\".\n\nFor founders, builders and small teams making software, technical or not. Sofiane runs only when you name it. It never sees your chats, only the short, general question your AI sends. It doesn't read your code or files and doesn't take actions in other apps.",
+        "longDescription": "AI is powerful. It just doesn't know what good looks like. Sofiane trains your AI with playbooks, checklists, tips and stories from people who've built, scaled and sold software, written by people, not by AI. You ask in your own words, and your AI uses what it learned to do the work, across 12 pillars: design, architecture, build, security, performance, reliability, costs, marketing, usability, taste, AI-ready and go-to-market.\n\nTry asking:\n• Ask Sofiane to check over my web app before I launch it\n• Ask Sofiane how to keep my API keys safe\n• Ask Sofiane what questions to answer before I build an iPhone app\n• Use Sofiane to make a kickoff deck for our new feature\n• Ask Sofiane how to avoid a surprise AI bill\n\nFor product managers, engineers, founders, sales and marketing, technical or not. Sofiane is free and runs only when you name it. It never sees your chats, only the short, general question your AI sends. It doesn't read your code or files and doesn't take actions in other apps.",
         "developerName": "Sofiane",
         "category": "Productivity",
         "capabilities": [
-          "Find playbooks, tips and trade-offs",
-          "Follow a playbook step by step",
+          "Train your AI with playbooks, tips and trade-offs",
+          "Check work against a checklist before it goes out",
           "Look up products, standards and terms",
           "Send a support message to Sofi"
         ],
@@ -39,9 +39,9 @@
         "privacyPolicyURL": "https://sofiane.ai/privacy",
         "termsOfServiceURL": "https://sofiane.ai/terms",
         "defaultPrompt": [
-          "Ask Sofiane what I can ask",
-          "Ask Sofiane to help me build a web app",
-          "Ask Sofiane if my app is safe to launch"
+          "Ask Sofiane to check over my web app before I launch it",
+          "Ask Sofiane how to keep my API keys safe",
+          "Use Sofiane to make a kickoff deck for our new feature"
         ],
         "brandColor": "#171717",
         "brandColorDark": "#EBEBEB",
@@ -58,16 +58,16 @@
               "expected_behavior": "Opens Sofiane's Getting started: a short explanation and four goals to pick from, each with starter prompts. No search is run."
             },
             {
-              "description": "Follow a playbook one step at a time",
+              "description": "Use a playbook",
               "prompt": "Ask Sofiane to help me build a web app",
               "tools_triggered": "knowledge",
-              "expected_behavior": "Opens the Launch a new web app playbook and walks through it one step at a time, asking before moving to the next step."
+              "expected_behavior": "Finds the Launch a new web app playbook, shows a card with the pillars Sofiane trained the AI on, and starts the work. It stops only where the member has to do something, such as creating an account."
             },
             {
               "description": "Answer a security question with a tip",
               "prompt": "Ask Sofiane where my API keys should live",
               "tools_triggered": "knowledge",
-              "expected_behavior": "Returns the entry on keeping paid API keys out of the app, with the concrete steps, and shows the Checked Sofiane line."
+              "expected_behavior": "Finds the tip on keeping paid API keys out of the app and answers in a few short lines by pillar, under a card that says Sofiane trained your AI on this."
             },
             {
               "description": "Look up a product, standard or term",
@@ -101,7 +101,7 @@
         "commerce_description": "Sofiane is free. It doesn't sell products or process payments."
       },
       "publication": {
-        "release_notes": "Sofiane connector and the sofiane skill. Sofiane runs only when you name it."
+        "release_notes": "Clearer answers grouped by pillar, a simpler card, checklists for decks, docs and launches, and example prompts. Sofiane still runs only when you name it."
       }
     }
   }
