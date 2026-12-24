@@ -1,7 +1,7 @@
 {
   "name": "sofiane",
   "displayName": "Sofiane",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "AI is powerful. It just doesn't know what good looks like. Say \"Sofiane\" and your AI gets playbooks, checklists and lessons from people who've built, scaled and sold software, then uses them to do the work right the first time: security, design, costs, launch, sales and more. Try \"Ask Sofiane to check over my web app before I launch it\", \"Ask Sofiane how to keep my API keys safe\" or \"Use Sofiane to make a kickoff deck\". Free. Runs only when you name it.",
   "author": {
     "name": "Sofiane",
@@ -19,6 +19,7 @@
     "best-practices",
     "ai-workflows"
   ],
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://sofiane.ai/privacy",
   "repository": "https://github.com/soficherif-ai/sofiane-plugin",
   "documentationUrl": "https://sofiane.ai/ask",

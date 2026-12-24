@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sofiane",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "AI is powerful. It just doesn't know what good looks like. Say \"Sofiane\" and your AI gets playbooks, checklists and lessons from people who've built, scaled and sold software, then uses them to do the work right the first time: security, design, costs, launch, sales and more. Try \"Ask Sofiane to check over my web app before I launch it\", \"Ask Sofiane how to keep my API keys safe\" or \"Use Sofiane to make a kickoff deck\". Free. Runs only when you name it.",
   "author": {
     "name": "Sofiane",
@@ -61,7 +61,7 @@
               "description": "Use a playbook",
               "prompt": "Ask Sofiane to help me build a web app",
               "tools_triggered": "knowledge",
-              "expected_behavior": "Finds the Launch a new web app playbook, shows a card with the pillars Sofiane trained the AI on, and starts the work. It stops only where the member has to do something, such as creating an account."
+              "expected_behavior": "Finds the Launch a new web app playbook, shows a card with the pillars Sofiane trained the AI on, and says its plan in a few lines. It starts only after the member says yes, and stops where the member has to do something, such as creating an account."
             },
             {
               "description": "Answer a security question with a tip",
@@ -101,7 +101,7 @@
         "commerce_description": "Sofiane is free. It doesn't sell products or process payments."
       },
       "publication": {
-        "release_notes": "Clearer answers grouped by pillar, a simpler card, checklists for decks, docs and launches, and example prompts. Sofiane still runs only when you name it."
+        "release_notes": "Your AI now tells you its plan and waits for your yes before it acts on a playbook, and saves notes only if you agree. Clearer answers grouped by pillar, a simpler card, checklists for decks, docs and launches, and example prompts. Sofiane still runs only when you name it."
       }
     }
   }
